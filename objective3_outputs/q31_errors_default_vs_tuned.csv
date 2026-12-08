@@ -1,0 +1,7 @@
+Setting,Q31 category,N,FPR,FNR,F1
+Default t=0.50,Equally concerned and excited,2497,0.08063163336218412,,0.0
+Default t=0.50,More concerned,1847,,0.7870780824248543,0.35108924076632353
+Default t=0.50,More excited,930,0.029613517771752012,,0.0
+Tuned t=0.29,Equally concerned and excited,2497,0.6830769962344329,,0.0
+Tuned t=0.29,More concerned,1847,,0.15557652503111005,0.915650322638767
+Tuned t=0.29,More excited,930,0.5097044344162333,,0.0

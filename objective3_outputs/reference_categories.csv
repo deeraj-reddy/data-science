@@ -1,0 +1,21 @@
+Predictor,Reference category
+country_name,Argentina
+age_group,18–29
+gender_harmonised,1.0
+education_harmonised,Lower secondary
+ideology_clean,0.0
+urbanicity_clean,1.0
+ai_heard,1.0
+aireg_us,1.0
+aireg_china,1.0
+aireg_eu,1.0
+aireg_country,1.0
+econ_sit,1.0
+satisfied_democracy,1.0
+intthreat_climatechange,1.0
+intthreat_econcondition,1.0
+intthreat_disease,1.0
+intthreat_misinfo,1.0
+intthreat_terrorism,1.0
+trust_people,1.0
+internetfreq,1.0
